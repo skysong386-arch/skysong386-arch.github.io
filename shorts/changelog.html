@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>버전 기록 — Jino 쇼츠 제작스튜디오</title>
+  <meta name="description" content="Jino 쇼츠 제작스튜디오의 버전별 바뀐 점.">
+  <meta name="theme-color" content="#0c1422">
+  <link rel="icon" href="../assets/jino/06-Browser-Icons/favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/jino/06-Browser-Icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/jino/06-Browser-Icons/apple-touch-icon.png">  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jino PRG Center 처음으로"><img src="../assets/jino/01-Header/jino-compact-dark.svg" alt="" style="width:36px;height:auto;border-radius:0"><span style="padding-left:12px;border-left:1px solid var(--line2)">Jino 쇼츠 <small>STUDIO</small></span></a>
+      <nav>
+        <a href="./">프로그램 소개</a>
+        <a class="btn small" href="./#get">받기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom: 40px">
+      <div class="wrap">
+        <p class="eyebrow">Changelog</p>
+        <h1 style="font-size: clamp(36px, 5vw, 56px)">버전 기록</h1>
+        <p class="lead">새 버전은 맨 위에 적어요. 업데이트는 새 버전을 받아 덮어 설치하면 되고, 작업 기록과 설정은 그대로 남아요.</p>
+      </div>
+    </section>
+    <section style="padding-bottom: 100px">
+      <div class="wrap log">
+<!-- LOG:START (tools/build.mjs가 changelog.md로 채웁니다. 직접 고치지 마세요) -->
+        <article class="v reveal latest" id="v0.11.0">
+          <div class="h"><span class="num">0.11.0</span><span class="date">2026년 11월 28일</span><span class="title">Claude 연결이 앱과 함께 일함 · Gemini 무료 키 다듬기</span></div>
+          <ul>
+            <li>Claude 데스크톱에서 "시안 만들어 줘"라고 하면 켜져 있는 앱이 시안을 만들고, Claude가 바꾼 내용이 앱 화면에 2초 안에 저절로 보입니다.</li>
+            <li>앱이 꺼져 있으면 Claude가 "앱을 먼저 켜 주세요"라고 안내합니다. 바탕화면에 'Jino 쇼츠 실행' 바로가기가 생겼습니다.</li>
+            <li>Gemini 무료 키: 쓸 수 있는 가장 좋은 무료 모델을 스스로 고르고, 하루 무료 한도가 차면 가벼운 모델로 자동으로 바꿉니다.</li>
+            <li>Gemini는 설교 전체를 한 번에 보내 하루 무료 횟수를 아낍니다. 키가 틀리거나 한도가 찼을 때 쉬운 말로 알려 줍니다(한도는 한국 시간 오후 5시쯤 다시 채워짐).</li>
+            <li>AI 연결 → Gemini에 '연결 시험' 단추가 생겼습니다(대본은 보내지 않음).</li>
+          </ul>
+        </article>
+        <article class="v reveal" id="v0.10.1">
+          <div class="h"><span class="num">0.10.1</span><span class="date">2026년 11월 28일</span><span class="title">Claude 데스크톱 연결 실기 통과</span></div>
+          <ul>
+            <li>Claude 구독만으로, Claude 데스크톱 채팅에서 "후보 골라 줘"라고 하면 Claude가 대본을 읽고 후보를 앱에 등록하는 것을 실제로 확인했습니다(추가 비용 0원).</li>
+            <li>AI에게 영상 파일 위치를 보내지 않도록 고쳤고, 후보 고르기 규칙에 설교 본문·원고 요지가 함께 가도록 고쳤습니다.</li>
+            <li>후보 카드에 어느 AI가 골랐는지(Claude 데스크톱 등) 보입니다. AI 연결 화면이 Claude 데스크톱 연결 상태를 바르게 보여 줍니다.</li>
+          </ul>
+        </article>
+        <article class="v reveal" id="v0.10.0">
+          <div class="h"><span class="num">0.10.0</span><span class="date">2026년 11월 28일</span><span class="title">새 시작 화면 · 영상 보관함 · AI 연결 화면</span></div>
+          <ul>
+            <li>시작 화면이 바뀌었습니다: 큰 제목, '지금 할 일' 안내, 3단계 카드, 제작 경로(설교 쇼츠·설교 요약·스토리 쇼츠), 최근 작업.</li>
+            <li>왼쪽 메뉴가 생겼습니다: 새 쇼츠·작업 목록, 영상 보관함, 음악 보관함, AI 연결, 의견·제작 로그, 설정.</li>
+            <li>영상 보관함: 모든 작업의 완성 영상과 10초 시안을 한곳에서 보고, 용량을 확인하고, 다 쓴 파일은 곁 파일(자막·출처표)까지 Windows 휴지통으로 보냅니다(되살리기 가능).</li>
+            <li>AI 연결 화면: '내 AI 하나 고르기' — Claude·ChatGPT·Gemini·아직 없음 중 하나만 고르면, 그 회사가 허락하는 방법으로 추가 비용 없이 세팅하는 단계가 나옵니다(Claude는 Claude 데스크톱 연결, ChatGPT는 복사·붙여넣기, Gemini와 '아직 없음'은 결제 등록 없는 무료 키). 유료 API 키는 맨 아래 '선택'으로만.</li>
+            <li>편집 화면: 단계마다 왼쪽 위에 '지금 할 일' 한 줄, 오른쪽 '작업 정보'는 기본 접힘(미리보기가 더 커짐, 되돌리기 버튼은 접힌 줄에도 있음).</li>
+            <li>고침: 끼워 넣기가 있는 쇼츠에서 대본 문장을 눌렀을 때 미리보기 위치가 멈춘 시간만큼 어긋나던 문제.</li>
+          </ul>
+        </article>
+        <article class="v reveal" id="v0.9.0">
+          <div class="h"><span class="num">0.9.0</span><span class="date">2026년 11월 28일</span><span class="title">길이 제한 없애기 · 문장 끼워 넣기 · 제작 로그</span></div>
+          <ul>
+            <li>말하지 않은 문장을 '끼워 넣기'로 넣으면 그 문장 뒤에서 화면이 잠시 멈추고(살짝 확대) 자막이 나오며, 그만큼 쇼츠가 길어집니다.</li>
+            <li>대본 문장에 마우스를 올리면 '+ 끼워 넣기' 버튼이 보입니다. 넣은 문장은 대본 아래 주황 줄로 보이고 고치기·빼기·되돌리기가 됩니다.</li>
+            <li>대본에 말하지 않은 문장을 덧붙이면 '시간 늘려 끼워 넣기' 또는 '덧붙임 자막' 중에서 고를 수 있습니다.</li>
+            <li>쇼츠 길이 때문에 만들기가 멈추지 않습니다. 3분이 넘으면 '유튜브에 일반 영상으로 올라갑니다'라고 안내만 합니다.</li>
+            <li>작곡자 허락을 확인 중인 음악이 1분 넘는 쇼츠에 들어가면 확인 창이 뜨고, '이해했고 내보내기'로 진행할 수 있습니다.</li>
+            <li>덧붙임 자막을 '영상 위 강조'와 '자막 자리' 중에서 고를 수 있고, 자막이 화면 폭을 넘지 않게 자동으로 맞춥니다.</li>
+            <li>어느 화면에서든 '💬 의견·문제 남기기'로 불편·버그·아이디어를 남기면 제작 백로그에 쌓여 다음 업데이트에 반영됩니다.</li>
+            <li>설정에 '업데이트 내역'과 '남긴 의견'이 생겼습니다.</li>
+          </ul>
+        </article>
+        <article class="v reveal" id="v0.3.0">
+          <div class="h"><span class="num">0.3.0</span><span class="date">2026년 11월 28일</span><span class="title">첫 실사용 피드백 반영</span></div>
+          <ul>
+            <li>프로그램 이름을 'Jino 쇼츠 제작스튜디오'로 바꿨습니다.</li>
+            <li>고친 대본이 실제 말하는 시각을 따라가고, '/'로 자막 화면을 나눌 수 있습니다.</li>
+            <li>짧은 쉼에서는 앞 자막이 1.5초까지 남아 깜빡이지 않습니다.</li>
+            <li>내 글꼴을 추가해 제목·자막에 쓸 수 있고, 제목 글자 크기를 바꿀 수 있습니다.</li>
+            <li>원본 듣기 때도 고친 자막과 고른 글꼴로 보입니다.</li>
+          </ul>
+        </article>
+        <article class="v reveal" id="v0.2.0">
+          <div class="h"><span class="num">0.2.0</span><span class="date">2026년 11월 28일</span><span class="title">설교 원고 자동 찾기</span></div>
+          <ul>
+            <li>설교 원고 폴더를 정해 두면 게시일로 원고를 자동으로 찾아 붙입니다.</li>
+            <li>한글(HWP)·PDF 원고를 읽어 자막 교정에 씁니다.</li>
+          </ul>
+        </article>
+        <article class="v reveal" id="v0.1.0">
+          <div class="h"><span class="num">0.1.0</span><span class="date">2026년 11월 28일</span><span class="title">첫 판</span></div>
+          <ul>
+            <li>설교 영상(파일·유튜브 링크) 불러오기, 이 PC에서 음성 인식(그래픽 카드 가속).</li>
+            <li>쇼츠 후보 고르기, 대본으로 다듬기, 자막 점검(원고·참조 영상 대조), 교회 음악 보관함.</li>
+            <li>1080×1920 쇼츠 내보내기(MP4 + SRT + 게시 꾸러미).</li>
+          </ul>
+        </article>
+<!-- LOG:END -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img class="fw" src="../assets/jino/04-Footer/jino-footer-white.svg" alt="Jino PRG Center · 목회 현장을 위한 탁월한 프로그램들">
+      <span style="order:3;width:100%">© <span data-year>2026</span> Kim Jin oh · Jino Shorts Studio · Apache-2.0</span>
+      <nav>
+        <a href="../">Jino PRG Center</a>
+        <a href="./">쇼츠 제작스튜디오</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../assets/main.js"></script>
+</body>
+</html>
