@@ -32,3 +32,15 @@ node tools/build.mjs "<앱 저장소>\CHANGELOG.md" <빌드 번호>
 - 안내 페이지: `download.html`(받는 방법). 주소는 drive.google.com만 받아들입니다.
 
 © 2026 Kim Jin oh · Jino Shorts Studio. 'Jino' 이름과 로고는 상표로, 사이트 코드와 별개입니다.
+
+
+## 제품 06 · Jino Media Studio
+- 페이지: `media-studio/` · 앱 아이콘: `assets/jino-programs/02-App-Icons/06-media-studio/` (SVG·PNG 16~1024·ICO)
+- 카드 `assets/jino-programs/cards/06-media-studio-dark-960x540.*`, 공유 이미지 `assets/jino-programs/share/06-media-studio-1200x630.png`
+- 다운로드 링크는 `assets/downloads.js`의 `"media-studio"` 항목에 넣습니다. 비어 있으면 '곧 공개'로 보입니다.
+- 기준: Jino Brand·Product Standard 1.0.0(2026.12.04) §6. 설치 파일(EXE)과 Windows 실기·번역 품질 검증 전이므로 '시험판 검증 중'으로 표기합니다.
+
+## 캐릭터 이미지
+- 공개 폴더 `assets/jino/07-Character/`에는 **웹용 파생본(640·320px WebP)만** 둡니다. 2508px 원본은 이 저장소에 올리지 않습니다.
+- 용도(표준 §5): Round → 만든 사람 소개, App Guide → 받는 방법·도움말, 손 펼친 컷아웃 → 제품 안내, Profile Avatar·Rounded Square → 프로필·지원 화면.
+- 공개 저장소에 한 번 올린 이미지는 지워도 Git 기록에 남습니다.

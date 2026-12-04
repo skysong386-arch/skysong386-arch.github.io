@@ -21,6 +21,14 @@ window.JINO_DOWNLOADS = {
     os: "Windows 10·11 64비트",
     page: "shorts/"
   },
+  "media-studio": {
+    name: "Jino Media Studio",
+    url: "",
+    version: "0.2.0",
+    size: "",
+    os: "Windows",
+    page: "media-studio/"
+  },
   "hwp-pdf-pro": {
     name: "Jino HWP to PDF All Action PRO",
     url: "",
