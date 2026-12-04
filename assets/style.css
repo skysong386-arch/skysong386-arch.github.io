@@ -505,3 +505,12 @@ footer .fw { height: 46px; width: auto; }
   .guide-ch { flex-direction: column; align-items: center; }
 }
 .guide-ch img { -webkit-mask-image: linear-gradient(180deg, #000 82%, transparent 100%); mask-image: linear-gradient(180deg, #000 82%, transparent 100%); }
+
+/* ---------- 첫 화면 캐릭터 · 쇼츠 화면 속 인물 ---------- */
+.orbit .hero-ch { position: absolute; left: 50%; bottom: 0; width: 84%; height: auto; transform: translateX(-50%); z-index: 2; pointer-events: none; filter: drop-shadow(0 -6px 30px rgba(0,0,0,.35)); }
+.orbit:has(.hero-ch) .core { display: none; }
+.orbit:has(.hero-ch) .glow { inset: 8% 14% 22%; }
+.orbit:has(.hero-ch) { -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent 99%); mask-image: linear-gradient(180deg, #000 80%, transparent 99%); }
+.phone .fig-ch { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: 104%; max-width: none; height: auto; pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 88%, rgba(0,0,0,.6) 100%); mask-image: linear-gradient(180deg, #000 88%, rgba(0,0,0,.6) 100%); }
+.phone .cap, .phone .ttl, .phone .badge, .phone .logo { z-index: 2; }

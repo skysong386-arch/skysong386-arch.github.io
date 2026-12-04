@@ -42,5 +42,6 @@ node tools/build.mjs "<앱 저장소>\CHANGELOG.md" <빌드 번호>
 
 ## 캐릭터 이미지
 - 공개 폴더 `assets/jino/07-Character/`에는 **웹용 파생본(640·320px WebP)만** 둡니다. 2508px 원본은 이 저장소에 올리지 않습니다.
+- 첫 화면: `jino-character-hero-900/480.webp`(손 펼친 컷아웃, 투명 배경) · 쇼츠 화면 속 인물: `jino-character-shorts-bust-480.webp`
 - 용도(표준 §5): Round → 만든 사람 소개, App Guide → 받는 방법·도움말, 손 펼친 컷아웃 → 제품 안내, Profile Avatar·Rounded Square → 프로필·지원 화면.
 - 공개 저장소에 한 번 올린 이미지는 지워도 Git 기록에 남습니다.
