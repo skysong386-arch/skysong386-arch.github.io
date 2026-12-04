@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-root="../">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,7 +12,8 @@
   <meta name="theme-color" content="#0c1422">
   <link rel="icon" href="../assets/jino/06-Browser-Icons/favicon.ico" sizes="any">
   <link rel="icon" href="../assets/jino/06-Browser-Icons/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/jino/06-Browser-Icons/apple-touch-icon.png">  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="apple-touch-icon" href="../assets/jino/06-Browser-Icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -38,15 +39,15 @@
           <h1>설교 한 편에서,<br><span class="hl">한 손에 쥐는 1분.</span></h1>
           <p class="lead">설교 영상을 넣으면 쇼츠가 될 대목을 골라 주고, 자막을 다듬어 세로 영상으로 내보내요. 모든 작업은 내 PC 안에서.</p>
           <div class="cta">
-            <span class="btn soon big" aria-disabled="true">곧 공개</span>
+            <a class="btn soon big" data-dl="shorts" aria-disabled="true">곧 공개</a>
             <a class="btn big" href="#features">어떻게 만드나요?</a>
           </div>
-          <p class="meta">Windows 10·11 64비트 · 약 310MB · 지금은 부교역자 시험판 진행 중 · <a href="changelog.html">버전 기록</a></p>
+          <p class="meta"><span data-dl-info="shorts">Windows 10·11 64비트 · 약 310MB</span> · <span data-dl-if="soon:shorts">지금은 부교역자 시험판 진행 중</span><span data-dl-if="ready:shorts" hidden>승인 후 받기 · <a href="../download.html">받는 방법</a></span> · <a href="changelog.html">버전 기록</a></p>
         </div>
 
         <div class="reveal" aria-hidden="true">
           <div class="win">
-            <div class="bar"><img src="../assets/brand/Jino-App.svg" alt="">Jino 쇼츠 제작스튜디오<span class="dots">— ▢ ✕</span></div>
+            <div class="bar"><img src="../assets/jino/03-Program-Cards/icons/jino-01-shorts-64.png" alt="">Jino 쇼츠 제작스튜디오<span class="dots">— ▢ ✕</span></div>
             <div class="body">
               <div class="steps"><span class="done">불러오기</span><span class="done">고르기</span><span class="now">다듬기</span><span>내보내기</span></div>
               <div class="ed">
@@ -136,7 +137,7 @@
           </ul>
         </div>
         <div class="win reveal" aria-hidden="true">
-          <div class="bar"><img src="../assets/brand/Jino-App.svg" alt="">자막 점검 · 남은 제안 2</div>
+          <div class="bar"><img src="../assets/jino/03-Program-Cards/icons/jino-01-shorts-64.png" alt="">자막 점검 · 남은 제안 2</div>
           <div class="body">
             <div class="line"><span class="t">12:08</span>그런데 하나님은 과정을 먼저 보십니다.</div>
             <div class="line on"><span class="t">12:19</span>그러니&nbsp;<span class="fix">낙심</span>&nbsp;<span class="ok">낙심하지</span>&nbsp;마십시오.</div>
@@ -195,7 +196,7 @@
             <div class="ttl" id="demoTitle">결과보다<br><em>과정</em>을 보시는 분</div>
             <div class="fig"></div>
             <div class="cap" style="font-size:14px">그런데 하나님은<br>과정을 먼저 보십니다</div>
-            <img class="logo" src="../assets/brand/Jino-Symbol-Color.svg" alt="">
+            <img class="logo" src="../assets/jino/01-Header/jino-compact-dark.svg" alt="">
           </div>
         </div>
       </div>
@@ -215,7 +216,7 @@
           </ul>
         </div>
         <div class="win reveal" aria-hidden="true">
-          <div class="bar"><img src="../assets/brand/Jino-App.svg" alt="">내보내기</div>
+          <div class="bar"><img src="../assets/jino/03-Program-Cards/icons/jino-01-shorts-64.png" alt="">내보내기</div>
           <div class="body">
             <div class="card" style="color:var(--sub)">1080×1920 세로 · 52.4초 · MP4 + SRT + 출처표 + 게시 꾸러미</div>
             <div class="row" style="display:flex; gap:8px; margin:12px 0">
@@ -266,13 +267,13 @@
           <p class="lead">관리자 암호 없이 ‘나만 설치’로 설치돼요.</p>
         </div>
         <div class="install">
-          <div class="i reveal"><b>설치 파일 받기</b><span>JinoShorts-Setup.exe(약 310MB)를 받아 실행해요.</span></div>
+          <div class="i reveal"><b>설치 파일 받기</b><span>‘다운로드 요청’을 보내고 승인되면 구글 드라이브에서 JinoShorts-Setup.exe(약 310MB)를 받아 실행해요. <a class="mint" href="../download.html">받는 방법</a></span></div>
           <div class="i reveal"><b>파란 경고 창</b><span>‘추가 정보’ → ‘실행’을 눌러요.</span><div class="smartscreen">Windows의 PC 보호<br><u>추가 정보</u> → <u>실행</u></div></div>
           <div class="i reveal"><b>약관과 설치 위치</b><span>‘나만 설치’를 고르고 위치는 그대로 두어도 돼요.</span></div>
           <div class="i reveal"><b>작업 데이터 위치</b><span>영상이 쌓이니 D 드라이브를 권해요. Claude를 쓰면 ‘Claude에 연결’에 체크.</span></div>
           <div class="i reveal"><b>완료</b><span>바탕화면 ‘Jino 쇼츠 제작스튜디오’를 눌러 시작해요.</span></div>
         </div>
-        <p class="note reveal">경고 창은 개인이 만든 프로그램이라 아직 코드 서명이 없어서 나와요. 이 페이지에서 안내한 파일인지 확인하고 실행해 주세요. <b>업데이트</b>는 새 버전을 받아 그대로 덮어 설치하면 돼요. 작업 기록과 설정은 그대로 남아요.</p>
+        <p class="note reveal">경고 창은 개인이 만든 프로그램이라 아직 코드 서명이 없어서 나와요. 이 페이지의 단추로 연 drive.google.com 주소에서 받은 파일인지 확인하고 실행해 주세요. 구글 드라이브가 ‘바이러스 검사를 할 수 없다’고 안내하면 큰 파일이라 그런 것이니 ‘무시하고 다운로드’를 누르면 돼요. <b>업데이트</b>는 새 버전을 받아 그대로 덮어 설치하면 돼요. 작업 기록과 설정은 그대로 남아요.</p>
       </div>
     </section>
 
@@ -280,13 +281,15 @@
     <section class="final" id="get">
       <div class="wrap reveal">
         <img src="../assets/jino/03-Program-Cards/icons/jino-01-shorts-256.png" alt="">
-        <h2>곧 누구나 받을 수 있어요.</h2>
-        <p class="lead" style="margin:18px auto 0">지금은 부교역자들과 함께 현장에서 시험하고 있어요. 다듬은 안정판부터 이 페이지에서 공개할게요.</p>
+        <h2 data-dl-if="soon:shorts">곧 받으실 수 있어요.</h2>
+        <h2 data-dl-if="ready:shorts" hidden>요청하시면 보내 드려요.</h2>
+        <p class="lead" style="margin:18px auto 0" data-dl-if="soon:shorts">지금은 부교역자들과 함께 현장에서 시험하고 있어요. 다듬은 안정판부터 ‘다운로드 요청 → 승인 → 받기’ 방식으로 나눠 드릴게요.</p>
+        <p class="lead" style="margin:18px auto 0" data-dl-if="ready:shorts" hidden>‘다운로드 요청’을 누르고 구글 드라이브에서 ‘액세스 권한 요청’을 보내 주세요. 확인 후 승인되면 메일로 알려 드려요.</p>
         <div class="cta">
-          <span class="btn soon big" aria-disabled="true">곧 공개</span>
-          <a class="btn big" href="changelog.html">버전 기록 보기</a>
+          <a class="btn soon big" data-dl="shorts" aria-disabled="true">곧 공개</a>
+          <a class="btn big" href="../download.html">받는 방법</a>
         </div>
-        <p class="meta">Windows 10·11 64비트 · 빈 공간 12GB 이상 권장</p>
+        <p class="meta"><span data-dl-info="shorts">Windows 10·11 64비트</span> · 빈 공간 12GB 이상 권장 · <a href="changelog.html">버전 기록</a></p>
       </div>
     </section>
   </main>
@@ -297,10 +300,12 @@
       <span style="order:3;width:100%">© <span data-year>2026</span> Kim Jin oh · Jino Shorts Studio · Apache-2.0</span>
       <nav>
         <a href="../">Jino PRG Center</a>
+        <a href="../download.html">받는 방법</a>
         <a href="changelog.html">버전 기록</a>
       </nav>
     </div>
   </footer>
+  <script src="../assets/downloads.js"></script>
   <script src="../assets/main.js"></script>
 </body>
 </html>
