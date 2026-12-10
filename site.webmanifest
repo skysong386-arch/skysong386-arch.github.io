@@ -1,0 +1,13 @@
+{
+  "name": "Jino PRG Center",
+  "short_name": "Jino",
+  "description": "목회 현장을 위한 탁월한 프로그램들",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101A2C",
+  "theme_color": "#101A2C",
+  "icons": [
+    { "src": "/assets/jino/06-Browser-Icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/jino/06-Browser-Icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,4 +1,4 @@
-/* Jino PRG Center — 공통 스타일 (로고 세트: 네이비 #101A2C · 민트 #58F0B8) */
+/* Jino PRG Center — 공통 스타일 (CI 2.0: 네이비 무대 #101A2C · 브랜드 민트 #4EE8B0) */
 :root {
   --bg: #0c1422;
   --bg2: #101a2c;
@@ -9,9 +9,9 @@
   --text: #f5f8ff;
   --sub: #a9b6cc;
   --mute: #6f7e98;
-  --mint: #58f0b8;
-  --mint-d: #2fcf95;
-  --mint-bg: rgba(88, 240, 184, 0.12);
+  --mint: #4ee8b0;
+  --mint-d: #22c28c;
+  --mint-bg: rgba(78, 232, 176, 0.12);
   --amber: #ffb547;
   --amber-bg: rgba(255, 181, 71, 0.14);
   --yellow: #ffcf4a;
@@ -71,8 +71,8 @@ img, svg { display: block; max-width: 100%; }
   font-family: inherit;
 }
 .btn:hover { transform: translateY(-1px); background: rgba(245,248,255,.05); }
-.btn.mint { background: var(--mint); color: #08241a; border-color: var(--mint); box-shadow: 0 10px 34px rgba(88,240,184,.22); }
-.btn.mint:hover { background: #74f5c6; }
+.btn.mint { background: var(--mint); color: #08241a; border-color: var(--mint); box-shadow: 0 10px 34px rgba(78,232,176,.22); }
+.btn.mint:hover { background: #7ff0c6; }
 .btn.big { padding: 17px 30px; font-size: 18px; }
 .btn.soon { background: var(--panel2); color: var(--sub); border-color: var(--line2); cursor: default; box-shadow: none; }
 .btn.soon:hover { transform: none; }
@@ -94,7 +94,7 @@ h3 { font-size: 21px; letter-spacing: -0.02em; font-weight: 700; }
 .hero { padding: 96px 0 80px; position: relative; }
 .hero::before {
   content: ""; position: absolute; inset: -120px 0 auto; height: 620px; z-index: -1;
-  background: radial-gradient(600px 340px at 78% 30%, rgba(88,240,184,.12), transparent 70%),
+  background: radial-gradient(600px 340px at 78% 30%, rgba(78,232,176,.12), transparent 70%),
               radial-gradient(520px 300px at 18% 62%, rgba(255,150,60,.12), transparent 70%),
               radial-gradient(500px 300px at 10% 10%, rgba(80,120,255,.10), transparent 70%);
 }
@@ -163,7 +163,7 @@ ul.points b { color: var(--text); font-weight: 600; }
 .score { margin-left: auto; color: var(--mint); font-weight: 800; font-size: 14px; }
 .card .q { margin-top: 8px; color: var(--text); font-weight: 600; font-size: 14px; }
 .card .s { color: var(--mute); font-size: 12px; margin-top: 4px; }
-.card.pick { border-color: rgba(88,240,184,.45); box-shadow: 0 0 0 3px rgba(88,240,184,.08); }
+.card.pick { border-color: rgba(78,232,176,.45); box-shadow: 0 0 0 3px rgba(78,232,176,.08); }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line2); color: var(--sub); font-size: 13px; font-weight: 600; cursor: pointer; background: transparent; font-family: inherit; transition: all .2s; }
@@ -261,10 +261,10 @@ a.prog:hover { transform: translateY(-4px); border-color: rgba(255,169,77,.6); b
 
 /* 궤도: 가운데 센터 심볼, 둘레를 프로그램 아이콘이 천천히 돈다 */
 .orbit { --R: 196px; --T: 70s; position: relative; width: min(500px, 100%); max-width: 100%; aspect-ratio: 1; margin-left: auto; }
-.orbit .glow { position: absolute; inset: 18%; border-radius: 50%; background: radial-gradient(circle, rgba(88,240,184,.30), rgba(88,240,184,0) 68%); filter: blur(10px); animation: breathe 6s ease-in-out infinite; }
+.orbit .glow { position: absolute; inset: 18%; border-radius: 50%; background: radial-gradient(circle, rgba(78,232,176,.30), rgba(78,232,176,0) 68%); filter: blur(10px); animation: breathe 6s ease-in-out infinite; }
 .orbit .ringline { position: absolute; inset: calc(50% - var(--R)); border-radius: 50%; border: 1px dashed rgba(245,248,255,.13); }
-.orbit .ringline.in { inset: calc(50% - var(--R) * .62); border-style: solid; border-color: rgba(88,240,184,.12); }
-.orbit .core { position: absolute; left: 50%; top: 50%; width: 38%; transform: translate(-50%, -50%); border-radius: 26%; background: linear-gradient(160deg, #1a2a45, #0f1a2d); border: 1px solid rgba(245,248,255,.14); box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 10px rgba(88,240,184,.05), inset 0 1px 0 rgba(255,255,255,.08); display: grid; place-items: center; aspect-ratio: 1; }
+.orbit .ringline.in { inset: calc(50% - var(--R) * .62); border-style: solid; border-color: rgba(78,232,176,.12); }
+.orbit .core { position: absolute; left: 50%; top: 50%; width: 38%; transform: translate(-50%, -50%); border-radius: 26%; background: linear-gradient(160deg, #1a2a45, #0f1a2d); border: 1px solid rgba(245,248,255,.14); box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 10px rgba(78,232,176,.05), inset 0 1px 0 rgba(255,255,255,.08); display: grid; place-items: center; aspect-ratio: 1; }
 .orbit .core img { width: 64%; }
 .orbit .core::after { content: ""; position: absolute; right: 9%; bottom: 9%; width: 7%; aspect-ratio: 1; border-radius: 2px; background: var(--yellow); box-shadow: 0 0 14px rgba(255,207,74,.9); }
 .orbit .ring { position: absolute; inset: 0; animation: spin var(--T) linear infinite; }
@@ -285,17 +285,17 @@ a.prog:hover { transform: translateY(-4px); border-color: rgba(255,169,77,.6); b
 }
 .tile::before {
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
-  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(88,240,184,.13), transparent 60%);
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(78,232,176,.13), transparent 60%);
 }
 .tile:hover::before { opacity: 1; }
-a.tile:hover { transform: translateY(-4px); border-color: rgba(88,240,184,.4); }
+a.tile:hover { transform: translateY(-4px); border-color: rgba(78,232,176,.4); }
 .tile .ic { width: 56px; height: 56px; border-radius: 15px; }
 .tile .no { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--mute); margin-top: 18px; }
 .tile h3 { margin-top: 6px; font-size: 21px; }
 .tile p { color: var(--sub); font-size: 15px; margin-top: 8px; }
 .tile .state { margin-top: auto; padding-top: 18px; font-size: 13px; font-weight: 700; color: var(--mute); display: flex; align-items: center; gap: 8px; }
 .tile .state.go { color: var(--mint); }
-.tile.big { grid-column: span 2; grid-row: span 2; padding: 34px; background: radial-gradient(500px 300px at 85% 0%, rgba(88,240,184,.14), transparent 70%), linear-gradient(160deg, #19304c, #12203a); }
+.tile.big { grid-column: span 2; grid-row: span 2; padding: 34px; background: radial-gradient(500px 300px at 85% 0%, rgba(78,232,176,.14), transparent 70%), linear-gradient(160deg, #19304c, #12203a); }
 .tile.big .body { display: grid; grid-template-columns: 1fr 190px; gap: 26px; align-items: end; flex: 1; }
 .tile.big .body > * { min-width: 0; }
 .tile.big h3 { font-size: 30px; letter-spacing: -.03em; }
@@ -321,7 +321,7 @@ a.tile:hover { transform: translateY(-4px); border-color: rgba(88,240,184,.4); }
 .founder > * { min-width: 0; }
 .founder-card {
   position: relative; border-radius: 28px; padding: 56px 44px; overflow: hidden;
-  background: radial-gradient(420px 260px at 85% 0%, rgba(88,240,184,.16), transparent 70%), linear-gradient(160deg, #19304c, #101b2f);
+  background: radial-gradient(420px 260px at 85% 0%, rgba(78,232,176,.16), transparent 70%), linear-gradient(160deg, #19304c, #101b2f);
   border: 1px solid var(--line2); box-shadow: 0 40px 100px rgba(0,0,0,.45);
 }
 .founder-card::after { content: ""; position: absolute; right: 28px; bottom: 28px; width: 12px; height: 12px; border-radius: 3px; background: var(--yellow); box-shadow: 0 0 16px rgba(255,207,74,.8); }
@@ -330,7 +330,7 @@ a.tile:hover { transform: translateY(-4px); border-color: rgba(88,240,184,.4); }
 .founder-card .fc-role { margin-top: 6px; color: var(--mint); font-weight: 600; letter-spacing: .06em; font-size: 14px; }
 .founder blockquote { margin: 26px 0 0; padding-left: 18px; border-left: 3px solid var(--yellow); color: var(--text); font-size: 19px; font-weight: 600; line-height: 1.6; }
 
-footer .fw { height: 46px; width: auto; }
+footer .fw { height: 32px; width: auto; }
 
 @media (max-width: 960px) {
   .hero-c .grid, .founder { grid-template-columns: 1fr; }
@@ -407,7 +407,7 @@ footer .fw { height: 46px; width: auto; }
 
 .dl-list { display: grid; gap: 12px; margin-top: 40px; }
 .dl-row { display: flex; align-items: center; gap: 16px; background: var(--panel); border: 1px dashed var(--line2); border-radius: 16px; padding: 18px 20px; }
-.dl-row.on { border-style: solid; border-color: rgba(88,240,184,.45); }
+.dl-row.on { border-style: solid; border-color: rgba(78,232,176,.45); }
 .dl-row > div:first-child { flex: 1; min-width: 0; }
 .dl-row b { display: block; font-size: 17px; }
 .dl-row span { color: var(--mute); font-size: 14px; }
@@ -458,7 +458,7 @@ footer .fw { height: 46px; width: auto; }
 
 .guide-ch { position: relative; display: flex; justify-content: center; }
 .guide-ch img { width: min(420px, 100%); height: auto; filter: drop-shadow(0 30px 60px rgba(0,0,0,.45)); }
-.guide-ch .bubble { position: absolute; left: 0; top: 8%; background: var(--panel); border: 1px solid rgba(88,240,184,.45); border-radius: 18px 18px 18px 4px; padding: 14px 18px; font-weight: 700; font-size: 17px; line-height: 1.5; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.guide-ch .bubble { position: absolute; left: 0; top: 8%; background: var(--panel); border: 1px solid rgba(78,232,176,.45); border-radius: 18px 18px 18px 4px; padding: 14px 18px; font-weight: 700; font-size: 17px; line-height: 1.5; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
 
 .doc { display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .doc .pg { width: min(380px, 100%); aspect-ratio: 210 / 297; background: #f5f8ff; color: #1a2333; border-radius: 6px; padding: 30px 28px; box-shadow: 0 30px 70px rgba(0,0,0,.5); font-size: 12px; line-height: 1.6; overflow: hidden; }
@@ -479,7 +479,7 @@ footer .fw { height: 46px; width: auto; }
 .checks .c span { color: var(--sub); font-size: 14px; display: block; margin-top: 6px; }
 
 /* 홈: 캐릭터 */
-.founder-card.ch { padding: 0; overflow: hidden; background: radial-gradient(360px 260px at 70% 20%, rgba(88,240,184,.14), transparent 70%), linear-gradient(160deg, #19304c, #101a2c); }
+.founder-card.ch { padding: 0; overflow: hidden; background: radial-gradient(360px 260px at 70% 20%, rgba(78,232,176,.14), transparent 70%), linear-gradient(160deg, #19304c, #101a2c); }
 .founder-card.ch img.portrait { display: block; width: 100%; height: auto; }
 .founder-card.ch .cap { padding: 18px 26px 24px; }
 .founder-card.ch .fc-name { margin-top: 0; font-size: clamp(28px, 3.2vw, 38px); }
