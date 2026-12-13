@@ -59,8 +59,9 @@ node tools/build.mjs "<앱 저장소>\CHANGELOG.md" <빌드 번호>
 - 기준 문서: Jino Photo Studio Pro 설계지침서 15장(CI 2.0)·20장(디자인 결정 기록).
 
 
-## 홈 2판 — 총괄 디자인 지침서 v1.2 적용 (2026.12.13)
-번호는 구글 드라이브 「2.Jino PRG Center 통합자료실」의 폴더 번호와 같습니다(DD-43). 01은 이 홈, 프로그램은 02–09.
+## 홈 2판 — 총괄 디자인 지침서 v1.3 적용 (2026.12.13)
+번호는 구글 드라이브 「2.Jino PRG Center 통합자료실」의 폴더 번호와 같습니다(DD-43). 01은 이 홈, 프로그램은 02–11(10·11은 색만 확정, DD-44). 다음 새 제품은 12.
+디자인 기준·로고·아이콘·캐릭터 원본·조견표는 드라이브 「Jino PRG Center 디자인 레퍼런스」 한 곳에 있습니다(DD-45). 아이콘은 그 폴더의 03 제품 아이콘에서 가져옵니다.
 
 | 번호 | 이름 | 색 | 아이콘 폴더 |
 | --- | --- | --- | --- |
@@ -73,6 +74,8 @@ node tools/build.mjs "<앱 저장소>\CHANGELOG.md" <빌드 번호>
 | 07 | Jino Worship FlowLab | #B765CD | `assets/icons/jino-07-worship-flowlab` |
 | 08 | Jino Media Studio | #EA75C2 | `assets/icons/jino-08-media-studio` |
 | 09 | Jino HanPDF Studio | #55BCFA | `assets/icons/jino-09-hanpdf-studio` |
+| 10 | Jino LifeTrack | #CD648D | (아이콘을 그린 뒤 `assets/icons/jino-10-…`, 카드도 그때) |
+| 11 | Jino SmartCapture | #9B8E27 | (아이콘을 그린 뒤 `assets/icons/jino-11-smartcapture`, 카드도 그때) |
 
 - 화면: 넓은 면은 무채색, 주 버튼은 밝은 무채색(`.btn.primary`, 옛 `.btn.mint`도 같은 모양), 민트는 로고 점·링크·연결 점에만.
 - 캐릭터: 한 페이지에 두 번까지, 서로 다른 그림. 첫 화면(hero)과 만든 사람(round). 말풍선으로 말하게 하지 않고, 인용은 이름을 밝힙니다.
@@ -80,3 +83,4 @@ node tools/build.mjs "<앱 저장소>\CHANGELOG.md" <빌드 번호>
 - `shorts/version.json`과 `shorts/changelog.*` 주소는 그대로입니다(쇼츠 앱의 '업데이트 확인'이 읽음).
 - 다운로드 키 `shorts`, `media-studio`는 각 페이지가 쓰므로 이름을 바꾸지 않았습니다. 나머지 키: `bibliotheca`, `photo-studio`, `smart-accounting`, `worship-flowlab`, `hanpdf-studio`.
 - 위 「CI 2.0 (2026.12.10 적용)」 절의 번호·색은 옛 기록입니다. 지금 기준은 이 표입니다.
+- 새 제품을 더하는 순서: 디자인 레퍼런스의 아이콘 폴더를 `assets/icons/`에 복사 → index.html 카드 하나·궤도·아이콘 줄 → `downloads.js` 항목 → 이 표 한 줄 → 새 갈래·풀 리퀘스트.
