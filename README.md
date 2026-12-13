@@ -83,4 +83,5 @@ node tools/build.mjs "<앱 저장소>\CHANGELOG.md" <빌드 번호>
 - `shorts/version.json`과 `shorts/changelog.*` 주소는 그대로입니다(쇼츠 앱의 '업데이트 확인'이 읽음).
 - 다운로드 키 `shorts`, `media-studio`는 각 페이지가 쓰므로 이름을 바꾸지 않았습니다. 나머지 키: `bibliotheca`, `photo-studio`, `smart-accounting`, `worship-flowlab`, `hanpdf-studio`.
 - 위 「CI 2.0 (2026.12.10 적용)」 절의 번호·색은 옛 기록입니다. 지금 기준은 이 표입니다.
+- 검색엔진 숨김(2026-12-13 목사님 결정): 모든 페이지에 `<meta name="robots" content="noindex, nofollow">`. 주소를 아는 사람만 들어옴(GitHub Pages는 개인 계정에서 비공개가 안 됨). 정식 출시 때 이 줄을 지움. robots.txt로 막지 않음(막으면 검색엔진이 noindex를 못 읽음).
 - 새 제품을 더하는 순서: 디자인 레퍼런스의 아이콘 폴더를 `assets/icons/`에 복사 → index.html 카드 하나·궤도·아이콘 줄 → `downloads.js` 항목 → 이 표 한 줄 → 새 갈래·풀 리퀘스트.
