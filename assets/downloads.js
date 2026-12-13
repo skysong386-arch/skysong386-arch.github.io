@@ -1,4 +1,5 @@
 // Jino PRG Center — 프로그램 받기(승인제) 설정
+// 순서와 번호는 드라이브 폴더 번호(02–09)와 같습니다(DD-43). 키 이름(shorts, media-studio)은 각 페이지가 쓰므로 바꾸지 마세요.
 //
 // ┌──────────────────────────────────────────────────────────────────┐
 // │  목사님이 고치실 곳은 아래 JINO_DOWNLOADS 한 곳뿐입니다.             │
@@ -13,48 +14,56 @@
 // │  보안을 위해 drive.google.com 주소만 받아들입니다.                  │
 // └──────────────────────────────────────────────────────────────────┘
 window.JINO_DOWNLOADS = {
-  "shorts": {
-    name: "Jino 쇼츠 제작스튜디오",
+  "bibliotheca": {
+    name: "02 Jino Bibliotheca",
     url: "",            // 예: "https://drive.google.com/file/d/xxxxxxxx/view?usp=sharing"
+    version: "1.5",
+    size: "",
+    os: "Windows · 웹 · Android",
+    page: ""
+  },
+  "photo-studio": {
+    name: "03·04 Jino Photo Studio PRO (PhotoDesk + PhotoLab)",
+    url: "",
+    version: "0.1.1",
+    size: "약 61MB",
+    os: "Windows 10·11 64비트",
+    page: ""
+  },
+  "shorts": {
+    name: "05 Jino Shorts Studio",
+    url: "",
     version: "0.11.0",
     size: "약 310MB",
     os: "Windows 10·11 64비트",
     page: "shorts/"
   },
+  "smart-accounting": {
+    name: "06 Jino SmartAccounting",
+    url: "",
+    version: "3.2",
+    size: "",
+    os: "Windows",
+    page: ""
+  },
+  "worship-flowlab": {
+    name: "07 Jino Worship FlowLab",
+    url: "",
+    version: "",
+    size: "",
+    os: "Windows",
+    page: ""
+  },
   "media-studio": {
-    name: "Jino Media Studio",
+    name: "08 Jino Media Studio",
     url: "",
     version: "0.2.0",
     size: "",
     os: "Windows",
     page: "media-studio/"
   },
-  "hwp-pdf-pro": {
-    name: "Jino HWP to PDF All Action PRO",
-    url: "",
-    version: "",
-    size: "",
-    os: "Windows",
-    page: ""
-  },
-  "bibliotheca": {
-    name: "Jino 비블리오테카",
-    url: "",
-    version: "",
-    size: "",
-    os: "Windows",
-    page: ""
-  },
-  "worship-setlist": {
-    name: "Jino 찬양 콘티 제작소",
-    url: "",
-    version: "",
-    size: "",
-    os: "Windows",
-    page: ""
-  },
-  "photo-collection": {
-    name: "Jino 사진 Collection 라이브러리 제작소",
+  "hanpdf-studio": {
+    name: "09 Jino HanPDF Studio",
     url: "",
     version: "",
     size: "",
